@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  html, body { margin: 0; padding: 0; width: 1200px; height: 630px; overflow: hidden; background: #141210; }
+  .card { position: relative; width: 1200px; height: 630px; }
+  svg.art { position: absolute; inset: 0; display: block; }
+  .lockup {
+    position: absolute;
+    left: 0; right: 0;
+    top: 206px;
+    text-align: center;
+    z-index: 2;
+  }
+  .word { position: relative; height: 132px; }
+  .word span {
+    position: absolute;
+    left: 0; right: 0; top: 0;
+    font-family: "Liberation Sans Narrow", "Liberation Sans", sans-serif;
+    font-weight: 700;
+    font-stretch: condensed;
+    font-size: 156px;
+    letter-spacing: 0.045em;
+    line-height: 0.82;
+  }
+  .ghost { color: #E23D28; transform: translate(5px, 3px); }
+  .ink { color: #141210; }
+  .tag {
+    margin-top: 10px;
+    font-family: "Liberation Sans Narrow", "Liberation Sans", sans-serif;
+    font-weight: 700;
+    font-stretch: condensed;
+    font-size: 24px;
+    letter-spacing: 0.5em;
+    color: #E23D28;
+    padding-left: 0.5em;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <svg class="art" width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="630" fill="#141210"/>
+
+    <!-- under-sheet, same die-cut, offset -->
+    <path fill="#C9BFAD" d="M62 52 H1102 V468 L922 602 H62 Z"/>
+
+    <!-- pegbar -->
+    <rect x="444" y="26" width="312" height="24" rx="3" fill="#2C2824"/>
+    <g fill="#4A433C">
+      <rect x="506" y="38" width="20" height="78" rx="10"/>
+      <rect x="590" y="38" width="20" height="78" rx="10"/>
+      <rect x="674" y="38" width="20" height="78" rx="10"/>
+    </g>
+
+    <!-- paper, bottom-right corner cut off -->
+    <path fill="#EBE4D6" d="M74 42 H1114 V456 L934 590 H74 Z"/>
+
+    <!-- acetate lying on the paper, cut on the same angle -->
+    <path fill="#F7F3EA" d="M106 74 H1082 V442 L958 558 H106 Z"/>
+    <path d="M106 74 H1082 V442 L958 558 H106 Z" fill="none" stroke="#141210" stroke-width="2" opacity="0.28"/>
+    <path d="M140 100 H390 L300 168 H140 Z" fill="#FFFFFF" opacity="0.22"/>
+    <!-- the wound -->
+    <path d="M1114 456 L934 590" fill="none" stroke="#E23D28" stroke-width="4"/>
+    <path d="M1082 442 L958 558" fill="none" stroke="#E23D28" stroke-width="3"/>
+
+    <!-- pegs -->
+    <g fill="#141210">
+      <circle cx="516" cy="112" r="15"/>
+      <circle cx="600" cy="112" r="15"/>
+      <circle cx="684" cy="112" r="15"/>
+    </g>
+    <g fill="#4A433C">
+      <circle cx="516" cy="112" r="9.5"/>
+      <circle cx="600" cy="112" r="9.5"/>
+      <circle cx="684" cy="112" r="9.5"/>
+    </g>
+    <g fill="#E4DDD0">
+      <circle cx="512" cy="108" r="2.4"/>
+      <circle cx="596" cy="108" r="2.4"/>
+      <circle cx="680" cy="108" r="2.4"/>
+    </g>
+
+    <!-- offcut, one short step down-right of the cut so the gap is charcoal -->
+    <path fill="#141210" opacity="0.45" d="M1140 482 L1140 612 L960 612 Z"/>
+    <path fill="#EBE4D6" d="M1132 470 L1132 600 L952 600 Z"/>
+    <path fill="#F7F3EA" d="M1132 486 L1132 584 L980 584 Z"/>
+    <path d="M1132 470 L952 600" fill="none" stroke="#E23D28" stroke-width="4"/>
+    <path d="M1078 512 L1112 538" stroke="#FFFFFF" stroke-width="7" opacity="0.35" stroke-linecap="square"/>
+
+    <!-- registration: corners clear of the title, one on the offcut -->
+    <g fill="none" stroke="#E23D28" stroke-width="2.4" stroke-linecap="square">
+      <g transform="translate(158 168)">
+        <circle cx="0" cy="0" r="13"/>
+        <path d="M-22 0 H22 M0 -22 V22"/>
+      </g>
+      <g transform="translate(158 508)">
+        <circle cx="0" cy="0" r="13"/>
+        <path d="M-22 0 H22 M0 -22 V22"/>
+      </g>
+      <g transform="translate(1072 552)">
+        <circle cx="0" cy="0" r="12"/>
+        <path d="M-20 0 H20 M0 -20 V20"/>
+      </g>
+    </g>
+
+    <!-- knife on the sheet, blade running down-left into the cut -->
+    <line x1="1097" y1="461" x2="1038" y2="512" stroke="#141210" stroke-width="11" stroke-linecap="square"/>
+    <polygon points="1047,494 1020,525 1057,508" fill="#E7E1D4"/>
+    <line x1="1097" y1="461" x2="1066" y2="484" stroke="#E23D28" stroke-width="3"/>
+
+    <!-- ink, lower left, clear of the registration cross -->
+    <g transform="translate(250 448)">
+      <rect x="9" y="0" width="16" height="8" fill="#E23D28"/>
+      <rect x="12" y="8" width="10" height="6" fill="#141210"/>
+      <rect x="1" y="14" width="32" height="38" rx="3" fill="#141210"/>
+      <rect x="7" y="26" width="20" height="3" fill="#E23D28"/>
+      <line x1="34" y1="30" x2="62" y2="30" stroke="#141210" stroke-width="3"/>
+      <polygon points="62,25 76,30 62,35" fill="#141210"/>
+    </g>
+
+    <g fill="none" stroke="#E23D28" stroke-width="1.6">
+      <path d="M74 18 V34 M48 42 H66"/>
+      <path d="M1114 18 V34 M1122 42 H1140"/>
+      <path d="M74 598 V614 M48 590 H66"/>
+    </g>
+  </svg>
+
+  <div class="lockup">
+    <div class="word">
+      <span class="ghost">TROQUEL</span>
+      <span class="ink">TROQUEL</span>
+    </div>
+    <div class="tag">CUT THE CEL</div>
+  </div>
+</div>
+</body>
+</html>

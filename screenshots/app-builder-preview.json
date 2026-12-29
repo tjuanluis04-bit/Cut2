@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Troquel",
+      "hasCanvas": true,
+      "bodyTextLen": 558,
+      "bodyTextHash": "aa3854b65be73729726732bb8d6b5b71d506ea5cef5370580756827eb999d916",
+      "bodyTextPrefix": "Troquel CORTES PARA ANIMACIÓN 2D Abrir Ejemplo Exportar Mover La",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Troquel",
+      "hasCanvas": true,
+      "bodyTextLen": 199,
+      "bodyTextHash": "c6e05c87ba6051b4a3f9e3f95cf2d404ee3a306b0e564c0b8cbfd886a9045bc2",
+      "bodyTextPrefix": "Troquel CORTES PARA ANIMACIÓN 2D Exportar Suelta un PNG aquí o a",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

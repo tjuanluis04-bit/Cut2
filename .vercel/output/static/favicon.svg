@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Troquel">
+  <rect width="32" height="32" rx="7" fill="#141210"/>
+  <path fill="#EBE4D6" d="M5 6h22v10.5L18.5 27H5z"/>
+  <path fill="none" stroke="#E23D28" stroke-width="3" stroke-linecap="butt" d="M27 16.5 18.5 27"/>
+  <circle cx="11.5" cy="11.2" r="2.35" fill="#141210"/>
+  <circle cx="18.2" cy="11.2" r="2.35" fill="#141210"/>
+</svg>
